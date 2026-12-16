@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Inspire Career Academy | Bramhapuri — Student Portal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(16px) saturate(160%);
+      -webkit-backdrop-filter: blur(16px) saturate(160%);
+      border: 1px solid rgba(226, 232, 240, 0.95);
+      box-shadow: 0 10px 28px -10px rgba(15, 23, 42, 0.06);
+    }
+    .glass-pill {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+    }
+    .video-shell:fullscreen, .video-shell:-webkit-full-screen {
+      width: 100vw !important;
+      height: 100vh !important;
+      background: #000 !important;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .video-shell:fullscreen video, .video-shell:-webkit-full-screen video {
+      max-height: calc(100vh - 60px);
+      width: 100%;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+  <!-- =========================================================
+       VIEW 1: HOME VIEW (Main Landing Page)
+  ========================================================= -->
+  <div id="view-home" class="pb-24 md:pb-12">
+    <!-- Top Strip -->
+    <div class="bg-slate-900 text-white text-[11px] py-2 px-3 text-center font-medium">
+      <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 mr-1.5 animate-pulse"></span>
+      <span data-i18n="ticker">Admissions Open: Police Bharti, Talathi, MPSC & Mahavitran — Samrat Ashok Chowk, Bramhapuri</span>
+    </div>
+
+    <!-- Sticky Mobile-Friendly Header -->
+    <header class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/80 px-3.5 sm:px-6 py-2.5">
+      <div class="max-w-5xl mx-auto flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-xs">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+            </svg>
+          </div>
+          <div class="truncate">
+            <h1 class="font-extrabold text-slate-900 text-sm sm:text-base truncate">Inspire Career Academy</h1>
+            <p class="text-[11px] text-slate-500 font-medium truncate">Bramhapuri • Govt. Exam Portal</p>
+          </div>
+        </div>
+
+        <!-- Profile & Marathi Settings Trigger -->
+        <button onclick="navigateTo('profile')" class="flex items-center gap-2 bg-slate-100 hover:bg-slate-200/80 pl-2 pr-3 py-1.5 rounded-xl transition shrink-0">
+          <div class="w-7 h-7 rounded-lg bg-slate-900 text-white text-xs font-extrabold flex items-center justify-center" id="navAvatarInitials">ST</div>
+          <div class="text-left">
+            <p class="text-[11px] font-bold text-slate-900 leading-none" id="navStudentName">Student</p>
+            <p class="text-[9px] text-slate-500 font-semibold mt-0.5">Profile • मराठी</p>
+          </div>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section (Mobile Optimized) -->
+    <section class="max-w-5xl mx-auto px-4 pt-6 sm:pt-10 pb-6">
+      <div class="grid lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <div class="inline-flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1 rounded-full text-[11px] font-bold text-slate-700">
+            <span class="text-amber-500">★★★★★</span>
+            <span>4.9 Rating (40+ Reviews) • Fanshi Chouk, Bramhapuri</span>
+          </div>
+
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight" data-i18n="heroTitle">
+            Smart Preparation for Maharashtra Govt. Exams in Bramhapuri.
+          </h2>
+
+          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed" data-i18n="heroSub">
+            Structured batches for MPSC, PSI-STI-ASO, Police Bharti, Talathi, ZP Bharti, and Mahavitran. Open any batch to watch class recordings, read chapter PDF notes, check assignments, and solve 10-mark tests.
+          </p>
+
+          <!-- Primary Mobile CTAs (No embedded video player here; clean selector button instead) -->
+          <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+            <a href="#courses-section" class="bg-slate-900 hover:bg-blue-600 text-white font-bold px-5 py-3.5 rounded-xl text-xs sm:text-sm text-center transition" data-i18n="ctaExplore">
+              Explore All Batches & Notes →
+            </a>
+            <button onclick="navigateTo('recordings-picker')" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-5 py-3.5 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm transition">
+              <span>▶</span>
+              <span data-i18n="ctaWatchRec">Watch Sample Recordings</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Seat Reservation Card -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-2xl p-4 sm:p-6 space-y-3.5">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-blue-600">2026–27 Admissions</span>
+                <h3 class="text-sm sm:text-base font-extrabold text-slate-900" data-i18n="formHeading">Register for Offline / Online Batch</h3>
+              </div>
+              <span class="bg-emerald-50 text-emerald-700 text-[10px] font-bold px-2 py-1 rounded-md">7 AM – 8 PM</span>
+            </div>
+
+            <form onsubmit="handleRegistration(event)" class="space-y-2.5">
+              <input type="text" id="bookName" required placeholder="Student Full Name" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm focus:bg-white focus:outline-none focus:border-blue-600">
+              <input type="tel" id="bookPhone" required pattern="[0-9]{10}" placeholder="10-Digit Mobile Number" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm focus:bg-white focus:outline-none focus:border-blue-600">
+              <select id="bookCourse" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold focus:bg-white focus:outline-none focus:border-blue-600">
+                <option value="Police Bharti">Police Bharti</option>
+                <option value="MPSC / PSI-STI-ASO">MPSC / PSI-STI-ASO</option>
+                <option value="Talathi Bharti">Talathi Bharti</option>
+                <option value="Mahavitran / Mahagenco">Mahavitran / Mahagenco</option>
+                <option value="ZP Bharti & CDPO">ZP Bharti & CDPO</option>
+                <option value="SSC CGL">SSC CGL</option>
+              </select>
+              <button type="submit" class="w-full bg-slate-900 hover:bg-blue-600 text-white font-bold py-3 rounded-xl text-xs sm:text-sm transition">
+                Save & Register Seat ✓
+              </button>
+            </form>
+
+            <div id="bookingConfirmation" class="hidden bg-emerald-50 border border-emerald-200 rounded-xl p-3 space-y-2">
+              <p class="text-xs font-bold text-emerald-900" id="bookingConfirmText">Registered!</p>
+              <a id="bookingWaBtn" href="#" target="_blank" class="block w-full text-center bg-emerald-600 text-white font-bold py-2 rounded-lg text-xs">
+                💬 Send Registration on Academy WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses-section" class="max-w-5xl mx-auto px-4 py-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-4 gap-3">
+        <div>
+          <span class="text-[11px] font-bold text-blue-600 uppercase tracking-wider">Tap Any Batch to Open Full Page</span>
+          <h3 class="text-lg sm:text-2xl font-extrabold text-slate-900" data-i18n="coursesHeading">Courses, Notes, Assignments & Tests</h3>
+        </div>
+        <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+          <button onclick="filterCourses('all', this)" class="filter-btn bg-slate-900 text-white text-xs font-bold px-3.5 py-1.5 rounded-xl shrink-0">All (6)</button>
+          <button onclick="filterCourses('state', this)" class="filter-btn glass-pill text-slate-700 text-xs font-bold px-3.5 py-1.5 rounded-xl shrink-0">MPSC & Police</button>
+          <button onclick="filterCourses('technical', this)" class="filter-btn glass-pill text-slate-700 text-xs font-bold px-3.5 py-1.5 rounded-xl shrink-0">Mahavitran</button>
+          <button onclick="filterCourses('central', this)" class="filter-btn glass-pill text-slate-700 text-xs font-bold px-3.5 py-1.5 rounded-xl shrink-0">ZP & SSC</button>
+        </div>
+      </div>
+
+      <div id="courseGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4"></div>
+    </section>
+
+    <!-- Toppers Section -->
+    <section id="toppers-section" class="max-w-5xl mx-auto px-4 py-6">
+      <div class="glass-card rounded-2xl p-4 sm:p-6">
+        <div class="flex items-center justify-between mb-4">
+          <div>
+            <span class="text-[10px] font-bold text-amber-600 uppercase tracking-wider">Selections</span>
+            <h3 class="text-base sm:text-xl font-extrabold text-slate-900">Our Selected Students</h3>
+          </div>
+          <span class="text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-1 rounded-lg">Bramhapuri Center</span>
+        </div>
+        <div id="toppersGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer class="max-w-5xl mx-auto px-4 pt-4">
+      <div class="glass-card rounded-2xl p-4 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h4 class="font-extrabold text-slate-900 text-sm sm:text-base">Inspire Career Academy, Bramhapuri</h4>
+          <p class="text-xs text-slate-500 mt-0.5">Samrat Ashok Chowk / Fanshi Chouk, Bramhapuri 441206 • 📞 097659 52362</p>
+        </div>
+        <div class="flex gap-2">
+          <a href="tel:+919765952362" class="bg-slate-900 text-white font-bold px-4 py-2 rounded-xl text-xs">Call Academy</a>
+          <a href="https://wa.me/919765952362" target="_blank" class="bg-emerald-600 text-white font-bold px-4 py-2 rounded-xl text-xs">WhatsApp</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Sticky Bottom Bar -->
+    <div class="fixed bottom-0 inset-x-0 z-30 md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 px-2 py-2 flex justify-around text-[11px] font-bold text-slate-700">
+      <a href="#courses-section" class="flex flex-col items-center"><span>📚</span><span>Courses</span></a>
+      <button onclick="navigateTo('recordings-picker')" class="flex flex-col items-center text-blue-600"><span>▶</span><span>Recordings</span></button>
+      <a href="#toppers-section" class="flex flex-col items-center"><span>🏆</span><span>Toppers</span></a>
+      <button onclick="navigateTo('profile')" class="flex flex-col items-center"><span>👤</span><span>Profile</span></button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VIEW 2: SAMPLE RECORDINGS COURSE PICKER & PLAYER PAGE
+       (Triggered when student taps "Watch Sample Recordings")
+  ========================================================= -->
+  <div id="view-recordings-picker" class="hidden min-h-screen bg-slate-50 pb-12">
+    <div class="sticky top-0 z-30 bg-white border-b border-slate-200 px-4 py-3 flex items-center gap-3">
+      <button onclick="goOneStepBack()" class="w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 flex items-center justify-center font-bold text-slate-800">←</button>
+      <div>
+        <h2 class="font-extrabold text-slate-900 text-sm sm:text-base">Sample Class Recordings</h2>
+        <p class="text-[11px] text-slate-500">Select a course to watch its recorded lecture</p>
+      </div>
+    </div>
+
+    <div class="max-w-3xl mx-auto px-4 pt-5 space-y-5">
+      <!-- Step 1: Course Selector Pills -->
+      <div class="space-y-2">
+        <label class="block text-xs font-bold text-slate-700">1. Choose Which Course Recording You Want to Watch:</label>
+        <div id="pickerCourseButtons" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+      </div>
+
+      <!-- Step 2: Active Selected Course Video Player -->
+      <div id="pickerPlayerContainer" class="glass-card rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <span class="text-[10px] font-bold uppercase text-blue-600" id="pickerActiveTag">Police Bharti Batch</span>
+            <h3 class="font-extrabold text-slate-900 text-sm sm:text-base" id="pickerActiveTitle">Lecture 01: Batch Orientation & Strategy</h3>
+          </div>
+          <span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded">HD Sample</span>
+        </div>
+
+        <div id="pickerVideoShell" class="video-shell rounded-xl overflow-hidden bg-black border border-slate-800">
+          <video id="pickerVideoElement" class="w-full aspect-video object-contain bg-black" playsinline preload="metadata"
+            src="https://res.cloudinary.com/oj4uc1hw/video/upload/v1797417659/gemini_generated_video_468b9950.mp4">
+          </video>
+          <div class="bg-slate-900 text-white px-3 py-2 flex items-center justify-between text-xs">
+            <div class="flex items-center gap-1.5">
+              <button onclick="togglePlay('pickerVideoElement', this)" id="pickerPlayBtn" class="bg-blue-600 px-3 py-1.5 rounded-lg font-bold">▶ Play</button>
+              <button onclick="skipVideo('pickerVideoElement', -10)" class="bg-slate-800 px-2.5 py-1.5 rounded-lg">⏪ 10s</button>
+              <button onclick="skipVideo('pickerVideoElement', 10)" class="bg-slate-800 px-2.5 py-1.5 rounded-lg">10s ⏩</button>
+            </div>
+            <button onclick="toggleFullscreen('pickerVideoShell', 'pickerVideoElement')" class="bg-slate-800 px-3 py-1.5 rounded-lg font-bold">⛶ Full Size</button>
+          </div>
+        </div>
+
+        <div class="pt-1 flex justify-end">
+          <button onclick="openFullCourseFromPicker()" class="text-xs font-bold text-blue-600 hover:underline">
+            Open Full Course Notes & 10-Mark Test →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VIEW 3: FULL-SCREEN COURSE PAGE
+       (Recordings, Notes PDFs, Chapter Assignments, 10M Test)
+  ========================================================= -->
+  <div id="view-course" class="hidden min-h-screen bg-slate-50 pb-24">
+    <!-- Sticky Top Back Header -->
+    <div class="sticky top-0 z-30 bg-white border-b border-slate-200 px-4 py-3">
+      <div class="max-w-4xl mx-auto flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <button onclick="goOneStepBack()" class="w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 flex items-center justify-center font-bold text-slate-800 shrink-0">←</button>
+          <div class="min-w-0">
+            <span id="coursePageTag" class="text-[10px] font-bold uppercase text-blue-600 block">Batch</span>
+            <h2 id="coursePageTitle" class="font-extrabold text-slate-900 text-sm sm:text-lg truncate">Course Name</h2>
+          </div>
+        </div>
+        <div id="coursePageBadge" class="w-9 h-9 rounded-xl text-white flex items-center justify-center shrink-0"></div>
+      </div>
+
+      <!-- 4 Clean Tabs -->
+      <div class="max-w-4xl mx-auto flex gap-4 mt-3 border-t border-slate-100 pt-2.5 overflow-x-auto no-scrollbar">
+        <button onclick="switchCourseTab('recordings')" id="ctab-recordings" class="ctab border-b-2 border-blue-600 text-blue-600 font-bold text-xs pb-1.5 whitespace-nowrap">🎥 Recordings</button>
+        <button onclick="switchCourseTab('notes')" id="ctab-notes" class="ctab border-b-2 border-transparent text-slate-500 font-bold text-xs pb-1.5 whitespace-nowrap">📄 Notes (PDF)</button>
+        <button onclick="switchCourseTab('assignments')" id="ctab-assignments" class="ctab border-b-2 border-transparent text-slate-500 font-bold text-xs pb-1.5 whitespace-nowrap">📝 Assignments</button>
+        <button onclick="switchCourseTab('test')" id="ctab-test" class="ctab border-b-2 border-transparent text-slate-500 font-bold text-xs pb-1.5 whitespace-nowrap">⚡ 10-Mark Test</button>
+      </div>
+    </div>
+
+    <!-- Course Content Container -->
+    <div id="coursePageContent" class="max-w-4xl mx-auto px-4 pt-5 space-y-4"></div>
+
+    <!-- Explicit Bottom Bar inside Course Page for WhatsApp Inquiry -->
+    <div class="fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 px-4 py-2.5">
+      <div class="max-w-4xl mx-auto flex items-center justify-between gap-3">
+        <p class="text-[11px] text-slate-600 font-medium hidden sm:block">Need batch fees or offline class timing?</p>
+        <a id="coursePageWaBtn" href="#" target="_blank" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-5 py-2.5 rounded-xl text-xs text-center shadow-xs">
+          💬 Ask About This Course on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VIEW 4: FULL-SCREEN IN-APP PDF READER VIEW
+       (Opens Notes & Assignments directly inside page; 1-step back!)
+  ========================================================= -->
+  <div id="view-pdf" class="hidden min-h-screen bg-slate-100 pb-12">
+    <div class="sticky top-0 z-30 bg-slate-900 text-white px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <button onclick="goOneStepBack()" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 flex items-center justify-center font-bold text-white shrink-0">←</button>
+        <div class="min-w-0">
+          <span id="pdfViewerType" class="text-[10px] font-bold uppercase text-amber-400 block">PDF Document</span>
+          <h2 id="pdfViewerTitle" class="font-bold text-white text-xs sm:text-sm truncate">Document Title</h2>
+        </div>
+      </div>
+      <span class="text-[10px] bg-slate-800 px-2.5 py-1 rounded-lg font-semibold shrink-0">Read-Only View</span>
+    </div>
+
+    <!-- Clean Simulated A4 PDF Page inside Mobile/Desktop -->
+    <div class="max-w-3xl mx-auto px-3 sm:px-6 pt-5">
+      <div class="bg-white rounded-2xl shadow-md border border-slate-200 p-5 sm:p-10 space-y-5 min-h-[75vh]">
+        <div class="border-b-2 border-slate-900 pb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <p class="text-[10px] font-extrabold uppercase tracking-widest text-blue-600">Inspire Career Academy • Bramhapuri</p>
+            <h3 id="pdfDocHeading" class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1">Chapter Title</h3>
+          </div>
+          <span id="pdfDocMeta" class="text-xs font-bold bg-slate-100 text-slate-700 px-3 py-1 rounded-lg">Batch Material</span>
+        </div>
+
+        <div id="pdfDocBody" class="space-y-4 text-xs sm:text-sm text-slate-800 leading-relaxed"></div>
+
+        <div class="pt-8 border-t border-slate-100 text-[11px] text-slate-400 flex justify-between">
+          <span>Inspire Career Academy, Samrat Ashok Chowk, Bramhapuri</span>
+          <span>Page 1 of 1</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VIEW 5: STUDENT PROFILE & SETTINGS FULL-SCREEN VIEW
+       (Includes English <-> Marathi Switcher & Enrolled Course)
+  ========================================================= -->
+  <div id="view-profile" class="hidden min-h-screen bg-slate-50 pb-12">
+    <div class="sticky top-0 z-30 bg-white border-b border-slate-200 px-4 py-3 flex items-center gap-3">
+      <button onclick="goOneStepBack()" class="w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 flex items-center justify-center font-bold text-slate-800">←</button>
+      <h2 class="font-extrabold text-slate-900 text-sm sm:text-base">Student Profile & Settings</h2>
+    </div>
+
+    <div class="max-w-lg mx-auto px-4 pt-6 space-y-5">
+      <!-- Identity Card -->
+      <div class="glass-card rounded-2xl p-4 flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-2xl bg-blue-600 text-white font-extrabold flex items-center justify-center text-base" id="drawerAvatar">ST</div>
+        <div>
+          <h3 class="font-extrabold text-slate-900 text-sm" id="drawerNameDisplay">Guest Student</h3>
+          <p class="text-xs text-slate-500" id="drawerPhoneDisplay">Bramhapuri Center</p>
+          <span class="inline-block mt-1 text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded" id="drawerCourseBadge">Selected Course: Police Bharti</span>
+        </div>
+      </div>
+
+      <!-- Marathi / English Toggle -->
+      <div class="glass-card rounded-2xl p-4 space-y-2.5">
+        <label class="block text-xs font-bold text-slate-800">Portal Language (भाषा निवडा)</label>
+        <div class="grid grid-cols-2 gap-2 p-1 bg-slate-100 rounded-xl">
+          <button onclick="setLanguage('en')" id="langBtnEn" class="py-2 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-xs">English</button>
+          <button onclick="setLanguage('mr')" id="langBtnMr" class="py-2 rounded-lg text-xs font-bold text-slate-600">मराठी (Marathi)</button>
+        </div>
+      </div>
+
+      <!-- Student Details Form -->
+      <form onsubmit="saveProfileDetails(event)" class="glass-card rounded-2xl p-4 space-y-3">
+        <h4 class="text-xs font-extrabold text-slate-900">Your Course & Contact Info</h4>
+        <div>
+          <label class="block text-[11px] font-semibold text-slate-500 mb-1">Student Name</label>
+          <input type="text" id="profNameInput" placeholder="Enter your full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm">
+        </div>
+        <div>
+          <label class="block text-[11px] font-semibold text-slate-500 mb-1">Mobile Number</label>
+          <input type="tel" id="profPhoneInput" placeholder="10-digit mobile number" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm">
+        </div>
+        <div>
+          <label class="block text-[11px] font-semibold text-slate-500 mb-1">Joined / Target Batch</label>
+          <select id="profCourseInput" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm font-semibold">
+            <option value="Police Bharti">Police Bharti</option>
+            <option value="MPSC / PSI-STI-ASO">MPSC / PSI-STI-ASO</option>
+            <option value="Talathi Bharti">Talathi Bharti</option>
+            <option value="Mahavitran / Mahagenco">Mahavitran / Mahagenco</option>
+            <option value="ZP Bharti & CDPO">ZP Bharti & CDPO</option>
+            <option value="SSC CGL">SSC CGL</option>
+          </select>
+        </div>
+        <button type="submit" class="w-full bg-slate-900 hover:bg-blue-600 text-white font-bold py-3 rounded-xl text-xs sm:text-sm transition">
+          Save Changes ✓
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const ACADEMY_WA = "919765952362";
+    const DEMO_VIDEO_URL = "https://res.cloudinary.com/oj4uc1hw/video/upload/v1797417659/gemini_generated_video_468b9950.mp4";
+
+    // =========================================================
+    // 1. MULTI-SCREEN NAVIGATION WITH REAL BROWSER BACK SUPPORT
+    // =========================================================
+    let currentView = 'home';
+    let activeCourseId = 'police';
+    let pickerCourseId = 'police';
+
+    function showOnlyView(viewName) {
+      ['home', 'recordings-picker', 'course', 'pdf', 'profile'].forEach(v => {
+        const el = document.getElementById(`view-${v}`);
+        if (el) el.classList.add('hidden');
+      });
+      // Pause any playing videos when leaving a view
+      document.querySelectorAll('video').forEach(v => v.pause());
+      const target = document.getElementById(`view-${viewName}`);
+      if (target) target.classList.remove('hidden');
+      currentView = viewName;
+      window.scrollTo(0, 0);
+    }
+
+    function navigateTo(viewName, payload = {}) {
+      if (viewName === 'course' && payload.courseId) {
+        activeCourseId = payload.courseId;
+        renderCoursePage(activeCourseId);
+      } else if (viewName === 'recordings-picker') {
+        renderRecordingsPicker();
+      } else if (viewName === 'pdf' && payload.doc) {
+        renderPdfViewer(payload.doc);
+      }
+      history.pushState({ view: viewName, payload }, "", `#${viewName}`);
+      showOnlyView(viewName);
+    }
+
+    function goOneStepBack() {
+      if (history.state && history.state.view && history.state.view !== 'home') {
+        history.back();
+      } else {
+        showOnlyView('home');
+      }
+    }
+
+    window.addEventListener('popstate', (event) => {
+      if (event.state && event.state.view) {
+        const { view, payload } = event.state;
+        if (view === 'course' && payload?.courseId) {
+          activeCourseId = payload.courseId;
+          renderCoursePage(activeCourseId);
+        } else if (view === 'pdf' && payload?.doc) {
+          renderPdfViewer(payload.doc);
+        } else if (view === 'recordings-picker') {
+          renderRecordingsPicker();
+        }
+        showOnlyView(view);
+      } else {
+        showOnlyView('home');
+      }
+    });
+
+    // =========================================================
+    // 2. TRANSLATIONS (English Default + Marathi Inside Profile)
+    // =========================================================
+    const i18n = {
+      en: {
+        ticker: "Admissions Open: Police Bharti, Talathi, MPSC & Mahavitran — Samrat Ashok Chowk, Bramhapuri",
+        heroTitle: "Smart Preparation for Maharashtra Govt. Exams in Bramhapuri.",
+        heroSub: "Structured batches for MPSC, PSI-STI-ASO, Police Bharti, Talathi, ZP Bharti, and Mahavitran. Open any batch to watch class recordings, read chapter PDF notes, check assignments, and solve 10-mark tests.",
+        ctaExplore: "Explore All Batches & Notes →",
+        ctaWatchRec: "Watch Sample Recordings",
+        formHeading: "Register for Offline / Online Batch",
+        coursesHeading: "Courses, Notes, Assignments & Tests"
+      },
+      mr: {
+        ticker: "प्रवेश सुरू: पोलीस भरती, तलाठी, MPSC आणि महावितरण — सम्राट अशोक चौक, ब्रम्हपुरी",
+        heroTitle: "ब्रम्हपुरीतच करा महाराष्ट्र शासन स्पर्धा परीक्षांची परिपूर्ण तयारी.",
+        heroSub: "MPSC, PSI-STI-ASO, पोलीस भरती, तलाठी, जिल्हा परिषद आणि महावितरण परीक्षांसाठी क्लास रेकॉर्डिंग्ज, PDF नोट्स, असाइनमेंट्स आणि १० गुणांची सराव चाचणी.",
+        ctaExplore: "सर्व बॅचेस आणि नोट्स पहा →",
+        ctaWatchRec: "नमुना क्लास रेकॉर्डिंग पहा",
+        formHeading: "ऑफलाईन / ऑनलाईन बॅचसाठी नाव नोंदवा",
+        coursesHeading: "कोर्सेस, PDF नोट्स, असाइनमेंट्स आणि टेस्ट"
+      }
+    };
+
+    function setLanguage(lang) {
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang] && i18n[lang][key]) el.innerText = i18n[lang][key];
+      });
+      document.getElementById('langBtnEn').className = lang === 'en' ? "py-2 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-xs" : "py-2 rounded-lg text-xs font-bold text-slate-600";
+      document.getElementById('langBtnMr').className = lang === 'mr' ? "py-2 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-xs" : "py-2 rounded-lg text-xs font-bold text-slate-600";
+      localStorage.setItem('inspire_lang', lang);
+    }
+
+    // =========================================================
+    // 3. COURSE-SPECIFIC DATA (Exact Subject Questions, PDFs & Assignments)
+    // =========================================================
+    const courses = [
+      {
+        id: "police",
+        title: "Police Bharti Batch",
+        cat: "state",
+        tag: "Written + Ground",
+        color: "bg-blue-600",
+        icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>`,
+        desc: "100-mark written exam (Maths, Reasoning, Marathi Grammar, GK) & physical ground training.",
+        recordings: [
+          { title: "Lecture 01: Police Bharti Exam Pattern & Portal Walkthrough", duration: "01:15", free: true },
+          { title: "Lecture 02: Percentage & Profit-Loss Short Tricks", duration: "42:10", free: false },
+          { title: "Lecture 03: Maharashtra Police Administration & Ranks", duration: "38:45", free: false }
+        ],
+        notes: [
+          {
+            title: "Chapter 1: Marathi Grammar — Samas & Alankar.pdf",
+            meta: "Police Bharti • Marathi Vyakaran",
+            body: `<p class="font-bold text-slate-900">१. समास (Samas) महत्त्वाचे प्रकार:</p>
+                   <p>• <strong>अव्ययीभाव समास:</strong> पहिले पद महत्त्वाचे असते (उदा. आजन्म, यथाशक्ती, दररोज).</p>
+                   <p>• <strong>तत्पुरुष समास:</strong> दुसरे पद महत्त्वाचे असते (उदा. राजवाडा, देवघर, तोंडपाठ).</p>
+                   <p>• <strong>द्वंद्व समास:</strong> दोन्ही पदे महत्त्वाची असतात (उदा. आईवडील, रामलक्ष्मण).</p>
+                   <p>• <strong>बहुव्रीही समास:</strong> दोन्ही पदांव्यतिरिक्त तिसऱ्याच पदाचा बोध होतो (उदा. नीलकंठ, गजानन).</p>`
+          },
+          {
+            title: "Chapter 2: Chandrapur & Gadchiroli District GK.pdf",
+            meta: "Police Bharti • District Special",
+            body: `<p class="font-bold text-slate-900">चंद्रपूर व ब्रम्हपुरी जिल्हा विशेष माहिती:</p>
+                   <p>• ब्रम्हपुरी तालुका वैनगंगा नदीच्या काठावर वसलेला आहे.</p>
+                   <p>• ताडोबा-अंधारी व्याघ्र प्रकल्प चंद्रपूर जिल्ह्यात स्थित आहे.</p>
+                   <p>• महाराष्ट्र पोलीस दलाचे ब्रीदवाक्य: <strong>'सद्रक्षणाय खलनिग्रहणाय'</strong>.</p>`
+          }
+        ],
+        assignments: [
+          {
+            title: "Chapter 1: Assignment",
+            meta: "Arithmetic — Ratio, Proportion & Percentage (25 Questions)",
+            body: `<p class="font-bold text-slate-900">Chapter 1 Practice Assignment (Police Bharti Maths):</p>
+                   <p>Q1. एका वस्तूची खरेदी किंमत ₹800 असून ती ₹920 ला विकली, तर शेकडा नफा किती?</p>
+                   <p>Q2. 450 चे 24% + 350 चे 18% = किती?</p>
+                   <p>Q3. A आणि B यांच्या वयाचे गुणोत्तर 4:5 आहे. 6 वर्षांनंतर ते 5:6 होईल, तर A चे आजचे वय किती?</p>
+                   <p class="text-blue-700 font-semibold pt-2">टीप: सर्व उदाहरणे वहीत सोडवून उद्याच्या क्लासमध्ये तपासून घ्यावीत.</p>`
+          },
+          {
+            title: "Chapter 2: Assignment",
+            meta: "Marathi Grammar — Prayog & Vibhakti Worksheet",
+            body: `<p class="font-bold text-slate-900">Chapter 2 Practice Assignment (मराठी व्याकरण):</p>
+                   <p>१. खालील वाक्यांचा प्रयोग ओळखा: (अ) रामाने आंबा खाल्ला. (ब) ती गाणे गाते.</p>
+                   <p>२. विभक्तीचे आठही प्रकार व त्यांचे प्रत्यय तक्ता तयार करा.</p>`
+          }
+        ],
+        quiz10M: [
+          { q: "1. What is the official motto of Maharashtra Police?", opts: ["Satyameva Jayate", "Sadrakshanay Khalanigrahanay", "Seva Parmo Dharma"], ans: 1 },
+          { q: "2. Bramhapuri taluka is situated in which district?", opts: ["Gadchiroli", "Chandrapur", "Bhandara"], ans: 1 },
+          { q: "3. Who is the highest-ranking police officer in a state?", opts: ["SP", "DGP", "ACP"], ans: 1 },
+          { q: "4. How many marks is the Maharashtra Police Constable written exam?", opts: ["100 Marks", "150 Marks", "200 Marks"], ans: 0 },
+          { q: "5. Which major river flows along the eastern side of Bramhapuri?", opts: ["Wardha", "Wainganga", "Penganga"], ans: 1 }
+        ]
+      },
+      {
+        id: "mpsc",
+        title: "MPSC & PSI-STI-ASO",
+        cat: "state",
+        tag: "Combined Group B & C",
+        color: "bg-indigo-600",
+        icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>`,
+        desc: "Prelims & Mains integrated batch for Indian Polity, History, Economics & Current Affairs.",
+        recordings: [
+          { title: "Lecture 01: MPSC Combine Prelims Strategy & Portal Guide", duration: "01:15", free: true },
+          { title: "Lecture 02: Fundamental Rights (Articles 12 to 35)", duration: "51:20", free: false }
+        ],
+        notes: [
+          {
+            title: "Chapter 1: Indian Polity — Fundamental Rights.pdf",
+            meta: "MPSC Combine • Rajyaghatana",
+            body: `<p class="font-bold text-slate-900">मूलभूत हक्क (भाग ३ - कलम १२ ते ३५):</p>
+                   <p>• <strong>कलम १४:</strong> कायद्यापुढे समानता आणि कायद्याचे समान संरक्षण.</p>
+                   <p>• <strong>कलम १७:</strong> अस्पृश्यता पाळणे कायद्याने गुन्हा आहे.</p>
+                   <p>• <strong>कलम ३२:</strong> घटनात्मक उपाययोजनांचा हक्क (डॉ. आंबेडकरांनी यास 'राज्यघटनेचा आत्मा' म्हटले आहे).</p>`
+          }
+        ],
+        assignments: [
+          {
+            title: "Chapter 1: Assignment",
+            meta: "Indian Constitution — Preamble & Articles 1–51 MCQs",
+            body: `<p class="font-bold text-slate-900">Chapter 1 Assignment (MPSC Polity):</p>
+                   <p>1. Write a comparative chart of Fundamental Rights vs Directive Principles (DPSP).</p>
+                   <p>2. Solve 30 PYQs from MPSC Group B & C Prelims (2021–2025) on Citizenship & Preamble.</p>`
+          }
+        ],
+        quiz10M: [
+          { q: "1. Which Article of the Indian Constitution abolishes untouchability?", opts: ["Article 14", "Article 17", "Article 21"], ans: 1 },
+          { q: "2. Who was the Chairman of the Constituent Assembly Drafting Committee?", opts: ["Dr. B.R. Ambedkar", "Dr. Rajendra Prasad", "Pt. Jawaharlal Nehru"], ans: 0 },
+          { q: "3. Which Article did Dr. Ambedkar call the 'Heart and Soul' of the Constitution?", opts: ["Article 19", "Article 32", "Article 356"], ans: 1 },
+          { q: "4. Minimum age required to become a member of Lok Sabha is:", opts: ["21 Years", "25 Years", "30 Years"], ans: 1 },
+          { q: "5. A Money Bill in Parliament can be introduced first only in:", opts: ["Rajya Sabha", "Lok Sabha", "Joint Sitting"], ans: 1 }
+        ]
+      },
+      {
+        id: "talathi",
+        title: "Talathi Bharti Batch",
+        cat: "state",
+        tag: "TCS / IBPS Pattern",
+        color: "bg-emerald-600",
+        icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>`,
+        desc: "TCS/IBPS online test pattern training for English Vocabulary, Marathi, Reasoning & Revenue GK.",
+        recordings: [
+          { title: "Lecture 01: TCS Pattern English & Revenue Syllabus Overview", duration: "01:15", free: true },
+          { title: "Lecture 02: High-Frequency English Synonyms & Idioms", duration: "36:00", free: false }
+        ],
+        notes: [
+          {
+            title: "Chapter 1: Land Revenue Terms & 7/12 Extract.pdf",
+            meta: "Talathi Bharti • Mahasul Vibhag",
+            body: `<p class="font-bold text-slate-900">महसूल विभाग महत्त्वाच्या संज्ञा (७/१२ उतारा):</p>
+                   <p>• <strong>गाव नमुना नंबर ७:</strong> अधिकार पत्रक (मालकी हक्क दर्शवणारा उतारा).</p>
+                   <p>• <strong>गाव नमुना नंबर १२:</strong> पीक पाहणी पत्रक.</p>
+                   <p>• <strong>गाव नमुना नंबर ६:</strong> फेरफार नोंदवही (Mutation Register).</p>`
+          }
+        ],
+        assignments: [
+          {
+            title: "Chapter 1: Assignment",
+            meta: "TCS Pattern English — 50 Synonyms, Antonyms & One-Word Substitution",
+            body: `<p class="font-bold text-slate-900">Chapter 1 Assignment (Talathi English):</p>
+                   <p>1. Learn and write meanings with sentences for 25 TCS repeated idioms.</p>
+                   <p>2. Complete the 25-question Error Spotting & Active/Passive Voice sheet.</p>`
+          }
+        ],
+        quiz10M: [
+          { q: "1. Who maintains village land records and 7/12 extracts in Maharashtra?", opts: ["Talathi", "BDO", "Sarpanch"], ans: 0 },
+          { q: "2. A Talathi works directly under the supervision of which revenue officer?", opts: ["Tahsildar", "Police Inspector", "Z.P. CEO"], ans: 0 },
+          { q: "3. Which Village Form (Gaon Namuna) records crop details in 7/12?", opts: ["Form No. 6", "Form No. 7", "Form No. 12"], ans: 2 },
+          { q: "4. Choose the correct synonym of 'Abundant':", opts: ["Scarce", "Plentiful", "Brief"], ans: 1 },
+          { q: "5. Total marks in the TCS-pattern Talathi online examination:", opts: ["100 Marks", "200 Marks", "250 Marks"], ans: 1 }
+        ]
+      },
+      {
+        id: "mahavitran",
+        title: "Mahavitran / Mahagenco",
+        cat: "technical",
+        tag: "MSEB Power Exams",
+        color: "bg-amber-600",
+        icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
+        desc: "Technical & non-technical classes for Vidyut Sahayyak, Mahagenco, and Mahapareshan.",
+        recordings: [
+          { title: "Lecture 01: MSEB Technical Exam Pattern & Portal Demo", duration: "01:15", free: true },
+          { title: "Lecture 02: Transformer Principle & Losses", duration: "44:15", free: false }
+        ],
+        notes: [
+          {
+            title: "Chapter 1: Basic Electrical Laws & Transformers.pdf",
+            meta: "Mahavitran • Electrician / Wireman Trade",
+            body: `<p class="font-bold text-slate-900">मूलभूत विद्युत नियम (Basic Electrical):</p>
+                   <p>• <strong>Ohm's Law:</strong> V = I × R (Voltage = Current × Resistance).</p>
+                   <p>• <strong>Transformer:</strong> Mutual Induction तत्त्वावर कार्य करतो आणि फक्त AC सप्लायवर चालतो.</p>
+                   <p>• भारतातील घरगुती AC सप्लायची वारंवारता (Frequency) <strong>50 Hz</strong> असते.</p>`
+          }
+        ],
+        assignments: [
+          {
+            title: "Chapter 1: Assignment",
+            meta: "DC Motors, Transformers & Earthing Rules (40 Technical MCQs)",
+            body: `<p class="font-bold text-slate-900">Chapter 1 Assignment (Mahavitran Technical):</p>
+                   <p>1. Solve numericals on series & parallel resistance combinations.</p>
+                   <p>2. List all types of transformer losses (Core loss vs Copper loss) and cooling methods.</p>`
+          }
+        ],
+        quiz10M: [
+          { q: "1. What is the SI unit of Electric Current?", opts: ["Volt", "Ampere", "Ohm"], ans: 1 },
+          { q: "2. A Transformer operates on which electromagnetic principle?", opts: ["Mutual Induction", "Electrolysis", "Thermionic Emission"], ans: 0 },
+          { q: "3. Standard frequency of AC power supply in India is:", opts: ["50 Hz", "60 Hz", "100 Hz"], ans: 0 },
+          { q: "4. Which instrument is connected in series to measure circuit current?", opts: ["Voltmeter", "Ammeter", "Wattmeter"], ans: 1 },
+          { q: "5. What is the SI unit of electrical resistance?", opts: ["Watt", "Ohm", "Henry"], ans: 1 }
+        ]
+      },
+      {
+        id: "zp",
+        title: "ZP Bharti & CDPO",
+        cat: "central",
+        tag: "Zilla Parishad",
+        color: "bg-teal-600",
+        icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>`,
+        desc: "Special batch for Gramsevak, Arogya Sevak, Anganwadi Supervisor, and CDPO.",
+        recordings: [
+          { title: "Lecture 01: ZP & CDPO Syllabus Breakdown", duration: "01:15", free: true }
+        ],
+        notes: [
+          {
+            title: "Chapter 1: Panchayati Raj & Gram Panchayat Act.pdf",
+            meta: "ZP Bharti • Gramsevak & Vistar Adhikari",
+            body: `<p class="font-bold text-slate-900">महाराष्ट्र ग्रामपंचायत अधिनियम १९५८:</p>
+                   <p>• ग्रामपंचायतीचा कार्यकाळ पहिल्या सभेपासून <strong>५ वर्षे</strong> असतो.</p>
+                   <p>• <strong>ग्रामसेवक</strong> हा ग्रामपंचायतीचा पदसिद्ध सचिव असतो.</p>
+                   <p>• जिल्हा परिषदेचा मुख्य प्रशासकीय प्रमुख <strong>मुख्य कार्यकारी अधिकारी (CEO)</strong> असतो.</p>`
+          }
+        ],
+        assignments: [
+          {
+            title: "Chapter 1: Assignment",
+            meta: "Rural Development Schemes & ICDS Nutrition Table",
+            body: `<p class="font-bold text-slate-900">Chapter 1 Assignment (ZP & CDPO):</p>
+                   <p>1. Prepare notes on 73rd Constitutional Amendment and 3-tier Panchayati Raj in Maharashtra.</p>
+                   <p>2. List key objectives of ICDS (Integrated Child Development Services).</p>`
+          }
+        ],
+        quiz10M: [
+          { q: "1. Who is the administrative head of a Zilla Parishad?", opts: ["District Collector", "Chief Executive Officer (CEO)", "Tahsildar"], ans: 1 },
+          { q: "2. Who acts as the ex-officio Secretary of a Gram Panchayat?", opts: ["Talathi", "Gramsevak", "Police Patil"], ans: 1 },
+          { q: "3. What is the normal tenure of a Gram Panchayat in Maharashtra?", opts: ["3 Years", "5 Years", "6 Years"], ans: 1 },
+          { q: "4. ICDS (Anganwadi) scheme primarily focuses on:", opts: ["Rural Roads", "Child & Maternal Health/Nutrition", "Crop Insurance"], ans: 1 },
+          { q: "5. Which Constitutional Amendment gave constitutional status to Panchayati Raj?", opts: ["42nd Amendment", "73rd Amendment", "86th Amendment"], ans: 1 }
+        ]
+      },
+      {
+        id: "ssc",
+        title: "SSC CGL & Central Govt",
+        cat: "central",
+        tag: "SSC & Railway",
+        color: "bg-rose-600",
+        icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`,
+        desc: "Quantitative Aptitude, Reasoning, English Comprehension & Static GK for SSC CGL, CHSL, GD & RRB.",
+        recordings: [
+          { title: "Lecture 01: SSC Quantitative Aptitude & Reasoning Intro", duration: "01:15", free: true }
+        ],
+        notes: [
+          {
+            title: "Chapter 1: Trigonometry & Geometry Quick Formulas.pdf",
+            meta: "SSC CGL • Advance Maths",
+            body: `<p class="font-bold text-slate-900">SSC Advance Maths Key Identities:</p>
+                   <p>• sin²θ + cos²θ = 1</p>
+                   <p>• 1 + tan²θ = sec²θ</p>
+                   <p>• Sum of interior angles of an n-sided polygon = (n - 2) × 180°</p>`
+          }
+        ],
+        assignments: [
+          {
+            title: "Chapter 1: Assignment",
+            meta: "Quantitative Aptitude — Trigonometry & Algebra 30 Problems",
+            body: `<p class="font-bold text-slate-900">Chapter 1 Assignment (SSC CGL Maths):</p>
+                   <p>1. Solve 20 Tier-1 trigonometry value-putting questions within 15 minutes.</p>
+                   <p>2. Complete the Static GK list of National Parks & Dams in India.</p>`
+          }
+        ],
+        quiz10M: [
+          { q: "1. What is the value of sin²30° + cos²30°?", opts: ["0", "0.5", "1"], ans: 2 },
+          { q: "2. What is the sum of interior angles of a pentagon (5 sides)?", opts: ["360°", "540°", "720°"], ans: 1 },
+          { q: "3. Which is the longest river flowing entirely within India?", opts: ["Ganga", "Godavari", "Brahmaputra"], ans: 1 },
+          { q: "4. If a train covers 180 km in 3 hours, its speed in m/s is:", opts: ["16.67 m/s", "60 m/s", "20 m/s"], ans: 0 },
+          { q: "5. Kaziranga National Park is famous for:", opts: ["Asiatic Lion", "One-Horned Rhinoceros", "Snow Leopard"], ans: 1 }
+        ]
+      }
+    ];
+
+    // =========================================================
+    // 4. RENDER HOME COURSES & TOPPERS
+    // =========================================================
+    function renderCourses(cat = 'all') {
+      const grid = document.getElementById('courseGrid');
+      const list = cat === 'all' ? courses : courses.filter(c => c.cat === cat);
+      grid.innerHTML = list.map(c => `
+        <div onclick="navigateTo('course', { courseId: '${c.id}' })" class="glass-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between cursor-pointer active:scale-[0.99] hover:border-blue-400 transition group">
+          <div>
+            <div class="flex items-center justify-between">
+              <div class="w-10 h-10 rounded-xl ${c.color} text-white flex items-center justify-center shadow-xs">${c.icon}</div>
+              <span class="text-[10px] font-bold bg-slate-100 text-slate-600 px-2.5 py-1 rounded-lg">${c.tag}</span>
+            </div>
+            <h4 class="text-base font-extrabold text-slate-900 mt-3 group-hover:text-blue-600 transition">${c.title}</h4>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">${c.desc}</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-500">
+            <span>🎥 Videos • 📄 PDFs • ⚡ 10M Test</span>
+            <span class="text-blue-600">Open →</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterCourses(cat, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('bg-slate-900', 'text-white');
+        b.classList.add('glass-pill', 'text-slate-700');
+      });
+      btn.classList.add('bg-slate-900', 'text-white');
+      btn.classList.remove('glass-pill', 'text-slate-700');
+      renderCourses(cat);
+    }
+
+    const toppersData = [
+      { name: "Akshay Meshram", gender: "male", post: "Maharashtra Police", place: "Chandrapur Selection" },
+      { name: "Priyanka Kore", gender: "female", post: "Talathi (Revenue)", place: "Gadchiroli Selection" },
+      { name: "Saurabh Deshmukh", gender: "male", post: "MPSC Combine", place: "Prelims Qualified" },
+      { name: "Snehal Gedam", gender: "female", post: "Vidyut Sahayyak", place: "Mahavitran Selection" }
+    ];
+
+    function renderToppers() {
+      document.getElementById('toppersGrid').innerHTML = toppersData.map(t => {
+        const avatar = t.gender === "female"
+          ? `<div class="w-11 h-11 rounded-xl bg-pink-50 border border-pink-200 text-pink-600 flex items-center justify-center shrink-0"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a5 5 0 00-5 5v3a2 2 0 01-1 1.73V13h12v-1.27A2 2 0 0117 10V7a5 5 0 00-5-5zm0 13c-3.87 0-7 2.02-7 4.5V21h14v-1.5c0-2.48-3.13-4.5-7-4.5z"/></svg></div>`
+          : `<div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-200 text-blue-600 flex items-center justify-center shrink-0"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a4.5 4.5 0 100 9 4.5 4.5 0 000-9zm0 11c-4.14 0-7.5 2.13-7.5 4.75V21h15v-2.25C19.5 16.13 16.14 14 12 14z"/></svg></div>`;
+        return `
+          <div class="bg-white border border-slate-200/80 rounded-xl p-3.5 flex items-center gap-3">
+            ${avatar}
+            <div class="min-w-0">
+              <span class="text-[10px] font-bold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded">${t.post}</span>
+              <h4 class="font-extrabold text-slate-900 text-xs sm:text-sm mt-1 truncate">${t.name}</h4>
+              <p class="text-[11px] text-slate-500 truncate">${t.place}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // =========================================================
+    // 5. RECORDINGS PICKER VIEW (Select Course -> Watch Video)
+    // =========================================================
+    function renderRecordingsPicker() {
+      const btnWrap = document.getElementById('pickerCourseButtons');
+      btnWrap.innerHTML = courses.map(c => `
+        <button onclick="selectPickerCourse('${c.id}')" class="p-3 rounded-xl text-left border text-xs font-bold transition ${c.id === pickerCourseId ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-800 border-slate-200 hover:border-blue-400'}">
+          ${c.title}
+        </button>
+      `).join('');
+
+      const active = courses.find(c => c.id === pickerCourseId) || courses[0];
+      document.getElementById('pickerActiveTag').innerText = active.title;
+      document.getElementById('pickerActiveTitle').innerText = active.recordings[0].title;
+      const vid = document.getElementById('pickerVideoElement');
+      vid.pause();
+      vid.currentTime = 0;
+      document.getElementById('pickerPlayBtn').innerText = "▶ Play";
+    }
+
+    function selectPickerCourse(id) {
+      pickerCourseId = id;
+      renderRecordingsPicker();
+    }
+
+    function openFullCourseFromPicker() {
+      navigateTo('course', { courseId: pickerCourseId });
+    }
+
+    // =========================================================
+    // 6. FULL-SCREEN COURSE PAGE & TABS
+    // =========================================================
+    function renderCoursePage(courseId) {
+      const c = courses.find(x => x.id === courseId) || courses[0];
+      document.getElementById('coursePageTag').innerText = c.tag;
+      document.getElementById('coursePageTitle').innerText = c.title;
+      document.getElementById('coursePageBadge').className = `w-9 h-9 rounded-xl ${c.color} text-white flex items-center justify-center shrink-0`;
+      document.getElementById('coursePageBadge').innerHTML = c.icon;
+
+      const waMsg = `Hello Sir, I checked *${c.title}* on the Inspire Career Academy portal. Please share admission and batch timing details.`;
+      document.getElementById('coursePageWaBtn').href = `https://wa.me/${ACADEMY_WA}?text=${encodeURIComponent(waMsg)}`;
+
+      switchCourseTab('recordings');
+    }
+
+    function switchCourseTab(tab) {
+      document.querySelectorAll('.ctab').forEach(t => {
+        t.classList.remove('border-blue-600', 'text-blue-600');
+        t.classList.add('border-transparent', 'text-slate-500');
+      });
+      const activeBtn = document.getElementById(`ctab-${tab}`);
+      activeBtn.classList.add('border-blue-600', 'text-blue-600');
+      activeBtn.classList.remove('border-transparent', 'text-slate-500');
+
+      const c = courses.find(x => x.id === activeCourseId) || courses[0];
+      const container = document.getElementById('coursePageContent');
+
+      if (tab === 'recordings') {
+        container.innerHTML = `
+          <div id="courseVideoShell" class="video-shell rounded-2xl overflow-hidden bg-black border border-slate-800 shadow-md">
+            <video id="courseVideoPlayer" class="w-full aspect-video object-contain bg-black" playsinline preload="metadata" src="${DEMO_VIDEO_URL}"></video>
+            <div class="bg-slate-900 text-white px-3 py-2.5 flex items-center justify-between text-xs">
+              <div class="flex items-center gap-1.5">
+                <button onclick="togglePlay('courseVideoPlayer', this)" class="bg-blue-600 px-3 py-1.5 rounded-lg font-bold">▶ Play</button>
+                <button onclick="skipVideo('courseVideoPlayer', -10)" class="bg-slate-800 px-2.5 py-1.5 rounded-lg">⏪ 10s</button>
+                <button onclick="skipVideo('courseVideoPlayer', 10)" class="bg-slate-800 px-2.5 py-1.5 rounded-lg">10s ⏩</button>
+              </div>
+              <button onclick="toggleFullscreen('courseVideoShell', 'courseVideoPlayer')" class="bg-slate-800 px-3 py-1.5 rounded-lg font-bold">⛶ Full Size</button>
+            </div>
+          </div>
+
+          <div class="space-y-2.5">
+            <h3 class="text-xs font-extrabold text-slate-700 uppercase tracking-wider">Recorded Lectures (${c.title})</h3>
+            ${c.recordings.map((r, idx) => `
+              <div onclick="handleRecordingTap(${r.free})" class="glass-card p-3.5 rounded-xl flex items-center justify-between gap-3 cursor-pointer hover:border-blue-400">
+                <div class="flex items-center gap-3 min-w-0">
+                  <span class="w-8 h-8 rounded-lg ${r.free ? 'bg-blue-600 text-white' : 'bg-slate-200 text-slate-700'} flex items-center justify-center text-xs shrink-0">▶</span>
+                  <p class="text-xs sm:text-sm font-bold text-slate-900 truncate">${r.title}</p>
+                </div>
+                <span class="text-[10px] font-bold ${r.free ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-100 text-slate-600'} px-2.5 py-1 rounded-md shrink-0">
+                  ${r.free ? 'FREE • ' + r.duration : '🔒 Enrolled • ' + r.duration}
+                </span>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      } else if (tab === 'notes') {
+        container.innerHTML = `
+          <p class="text-xs text-slate-500">Tap any chapter PDF to open it directly on your screen:</p>
+          <div class="space-y-2.5">
+            ${c.notes.map((n, idx) => `
+              <div onclick="openDocInViewer('notes', ${idx})" class="glass-card p-4 rounded-xl flex items-center justify-between gap-3 cursor-pointer hover:border-blue-400 active:scale-[0.99] transition">
+                <div class="flex items-center gap-3 min-w-0">
+                  <span class="bg-rose-100 text-rose-700 font-extrabold text-[10px] px-2.5 py-1.5 rounded-lg shrink-0">PDF</span>
+                  <div class="min-w-0">
+                    <h4 class="font-bold text-slate-900 text-xs sm:text-sm truncate">${n.title}</h4>
+                    <p class="text-[11px] text-slate-500 truncate">${n.meta}</p>
+                  </div>
+                </div>
+                <span class="text-xs font-extrabold text-blue-600 shrink-0">Open →</span>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      } else if (tab === 'assignments') {
+        container.innerHTML = `
+          <p class="text-xs text-slate-500">Tap any chapter assignment PDF to view practice questions:</p>
+          <div class="space-y-2.5">
+            ${c.assignments.map((a, idx) => `
+              <div onclick="openDocInViewer('assignments', ${idx})" class="glass-card p-4 rounded-xl flex items-center justify-between gap-3 cursor-pointer hover:border-blue-400 active:scale-[0.99] transition">
+                <div class="flex items-center gap-3 min-w-0">
+                  <span class="bg-amber-100 text-amber-800 font-extrabold text-[10px] px-2.5 py-1.5 rounded-lg shrink-0">PDF</span>
+                  <div class="min-w-0">
+                    <h4 class="font-bold text-slate-900 text-xs sm:text-sm truncate">${a.title}</h4>
+                    <p class="text-[11px] text-slate-500 truncate">${a.meta}</p>
+                  </div>
+                </div>
+                <span class="text-xs font-extrabold text-blue-600 shrink-0">Open →</span>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      } else if (tab === 'test') {
+        container.innerHTML = `
+          <div class="glass-card rounded-2xl p-4 sm:p-6 space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+              <div>
+                <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">${c.title} — Practice Test</h3>
+                <p class="text-[11px] text-slate-500">5 Subject-Specific Questions × 2 Marks = 10 Marks</p>
+              </div>
+              <span class="text-xs font-bold bg-blue-100 text-blue-700 px-2.5 py-1 rounded-lg">10 Marks</span>
+            </div>
+
+            <div class="space-y-3.5">
+              ${c.quiz10M.map((item, idx) => `
+                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+                  <p class="font-bold text-slate-900 text-xs sm:text-sm">${item.q}</p>
+                  <div class="grid sm:grid-cols-3 gap-2">
+                    ${item.opts.map((opt, oIdx) => `
+                      <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold cursor-pointer">
+                        <input type="radio" name="cq${idx}" value="${oIdx}" class="accent-blue-600">
+                        <span>${opt}</span>
+                      </label>
+                    `).join('')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+
+            <button onclick="submitCourseTest()" class="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-3 rounded-xl text-xs sm:text-sm">
+              Submit Test & See Marks ✓
+            </button>
+
+            <div id="courseTestResult" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm font-bold text-emerald-900"></div>
+          </div>
+        `;
+      }
+    }
+
+    function handleRecordingTap(isFree) {
+      if (isFree) {
+        const v = document.getElementById('courseVideoPlayer');
+        if (v) { v.currentTime = 0; v.play().catch(() => {}); }
+      } else {
+        alert("This recorded class is unlocked for enrolled students. Watch the FREE sample lecture above or contact the academy below.");
+      }
+    }
+
+    function submitCourseTest() {
+      const c = courses.find(x => x.id === activeCourseId) || courses[0];
+      let marks = 0;
+      c.quiz10M.forEach((item, idx) => {
+        const sel = document.querySelector(`input[name="cq${idx}"]:checked`);
+        if (sel && Number(sel.value) === item.ans) marks += 2;
+      });
+      const res = document.getElementById('courseTestResult');
+      res.classList.remove('hidden');
+      res.innerText = `Result (${c.title}): You scored ${marks} / 10 Marks!`;
+    }
+
+    // =========================================================
+    // 7. IN-APP PDF DOCUMENT VIEWER (1-Step Back Supported)
+    // =========================================================
+    function openDocInViewer(type, index) {
+      const c = courses.find(x => x.id === activeCourseId) || courses[0];
+      const item = type === 'notes' ? c.notes[index] : c.assignments[index];
+      if (!item) return;
+      navigateTo('pdf', {
+        doc: {
+          typeLabel: type === 'notes' ? 'Study Notes PDF' : 'Assignment PDF',
+          title: item.title,
+          meta: item.meta,
+          body: item.body
+        }
+      });
+    }
+
+    function renderPdfViewer(doc) {
+      document.getElementById('pdfViewerType').innerText = doc.typeLabel;
+      document.getElementById('pdfViewerTitle').innerText = doc.title;
+      document.getElementById('pdfDocHeading').innerText = doc.title;
+      document.getElementById('pdfDocMeta').innerText = doc.meta;
+      document.getElementById('pdfDocBody').innerHTML = doc.body;
+    }
+
+    // =========================================================
+    // 8. VIDEO PLAYER HELPERS (Play, Skip ±10s, Fullscreen)
+    // =========================================================
+    function togglePlay(videoId, btn) {
+      const v = document.getElementById(videoId);
+      if (!v) return;
+      if (v.paused) {
+        v.play().then(() => { btn.innerText = "⏸ Pause"; }).catch(() => {});
+      } else {
+        v.pause();
+        btn.innerText = "▶ Play";
+      }
+    }
+
+    function skipVideo(videoId, sec) {
+      const v = document.getElementById(videoId);
+      if (!v || isNaN(v.duration)) return;
+      v.currentTime = Math.min(Math.max(0, v.currentTime + sec), v.duration);
+    }
+
+    function toggleFullscreen(shellId, videoId) {
+      const shell = document.getElementById(shellId);
+      const vid = document.getElementById(videoId);
+      if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+        if (shell.requestFullscreen) {
+          shell.requestFullscreen().catch(() => { if (vid?.webkitEnterFullscreen) vid.webkitEnterFullscreen(); });
+        } else if (shell.webkitRequestFullscreen) {
+          shell.webkitRequestFullscreen();
+        } else if (vid?.webkitEnterFullscreen) {
+          vid.webkitEnterFullscreen();
+        }
+      } else {
+        if (document.exitFullscreen) document.exitFullscreen();
+        else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+      }
+    }
+
+    // =========================================================
+    // 9. REGISTRATION & PROFILE STATE
+    // =========================================================
+    function handleRegistration(e) {
+      e.preventDefault();
+      const name = document.getElementById('bookName').value.trim();
+      const phone = document.getElementById('bookPhone').value.trim();
+      const course = document.getElementById('bookCourse').value;
+      saveProfileToStorage({ name, phone, course });
+
+      document.getElementById('bookingConfirmText').innerText = `✅ Seat saved for ${name} (${course})!`;
+      const wa = `*New Batch Registration*\nName: ${name}\nMobile: ${phone}\nCourse: ${course}\nCenter: Inspire Career Academy, Bramhapuri`;
+      document.getElementById('bookingWaBtn').href = `https://wa.me/${ACADEMY_WA}?text=${encodeURIComponent(wa)}`;
+      document.getElementById('bookingConfirmation').classList.remove('hidden');
+    }
+
+    function saveProfileDetails(e) {
+      e.preventDefault();
+      const name = document.getElementById('profNameInput').value.trim() || "Student";
+      const phone = document.getElementById('profPhoneInput').value.trim() || "Bramhapuri Center";
+      const course = document.getElementById('profCourseInput').value;
+      saveProfileToStorage({ name, phone, course });
+      goOneStepBack();
+    }
+
+    function saveProfileToStorage(data) {
+      localStorage.setItem('inspire_student_profile', JSON.stringify(data));
+      applyProfileUI(data);
+    }
+
+    function applyProfileUI(data) {
+      const initials = data.name.split(' ').map(w => w[0]).join('').toUpperCase().slice(0, 2) || "ST";
+      document.getElementById('navAvatarInitials').innerText = initials;
+      document.getElementById('drawerAvatar').innerText = initials;
+      document.getElementById('navStudentName').innerText = data.name.split(' ')[0];
+      document.getElementById('drawerNameDisplay').innerText = data.name;
+      document.getElementById('drawerPhoneDisplay').innerText = data.phone;
+      document.getElementById('drawerCourseBadge').innerText = `Selected Course: ${data.course}`;
+      document.getElementById('profNameInput').value = data.name === "Guest Student" ? "" : data.name;
+      document.getElementById('profPhoneInput').value = data.phone === "Bramhapuri Center" ? "" : data.phone;
+      document.getElementById('profCourseInput').value = data.course;
+    }
+
+    // Initialize App State
+    history.replaceState({ view: 'home' }, "", "#home");
+    const savedProfile = JSON.parse(localStorage.getItem('inspire_student_profile') || '{"name":"Guest Student","phone":"Bramhapuri Center","course":"Police Bharti"}');
+    applyProfileUI(savedProfile);
+    setLanguage(localStorage.getItem('inspire_lang') || 'en');
+    renderCourses();
+    renderToppers();
+  </script>
+</body>
+</html>
